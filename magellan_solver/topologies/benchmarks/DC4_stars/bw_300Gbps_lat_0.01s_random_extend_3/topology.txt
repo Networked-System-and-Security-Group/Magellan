@@ -1,0 +1,4 @@
+seed: 1772871135
+link 0 2 bandwidth=371858240145 delay=0.01
+link 1 2 bandwidth=151226198618 delay=0.01
+link 3 2 bandwidth=376915561237 delay=0.01

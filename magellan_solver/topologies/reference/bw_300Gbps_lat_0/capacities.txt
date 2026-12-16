@@ -1,0 +1,3 @@
+# dc_stage_capacities for placement search
+# DC ids are 0..N-1, in order.
+2,2,2,2

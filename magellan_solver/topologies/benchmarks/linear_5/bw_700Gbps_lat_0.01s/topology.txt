@@ -1,0 +1,5 @@
+seed: 0
+link 0 1 bandwidth=700000000000 delay=0.01
+link 1 2 bandwidth=700000000000 delay=0.01
+link 2 3 bandwidth=700000000000 delay=0.01
+link 3 4 bandwidth=700000000000 delay=0.01
